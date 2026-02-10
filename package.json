@@ -45,11 +45,11 @@
   },
   "devDependencies": {
     "concurrently": "^3.5.1",
-    "electron": "^2.0.2",
-    "electron-builder": "^20.15.1",
+    "electron": "^40.2.1",
+    "electron-builder": "^20.44.4",
     "jquery": "^3.3.1",
-    "react-scripts": "1.1.4",
-    "wait-on": "^2.1.0"
+    "react-scripts": "5.0.1",
+    "wait-on": "^9.0.3"
   },
   "resolutions": {
     "eslint-scope": "3.7.1"
